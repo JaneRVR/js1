@@ -1,0 +1,34 @@
+[
+  {
+    "id": "cd-1",
+    "titulo": "LOVE YOURSELF 承 ‘HER’",
+    "artista": "BTS",
+    "precio": 12.99,
+    "genero": "K-Pop",
+    "imagen": "img/lyh.jpg"
+  },
+  {
+    "id": "cd-2",
+    "titulo": "LOVE YOURSELF 轉 ‘TEAR’",
+    "artista": "BTS",
+    "precio": 10.99,
+    "genero": "K-Pop",
+    "imagen": "img/lyt.jpg"
+  },
+  {
+    "id": "cd-3",
+    "titulo": "DARK & WILD",
+    "artista": "BTS",
+    "precio": 11.99,
+    "genero": "K-Pop",
+    "imagen": "img/dandw.jpg"
+  },
+  {
+    "id": "cd-4",
+    "titulo": "BE",
+    "artista": "BTS",
+    "precio": 19.99,
+    "genero": "K-Pop",
+    "imagen": "img/be.jpg"
+  }
+]

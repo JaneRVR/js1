@@ -1,0 +1,297 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ── Layout container ── */
+
+#header-inner,
+main,
+#footer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* ── Header ── */
+
+#header {
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+#header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+#site-title {
+  font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", "NanumGothic", "Dotum", "Gulim", sans-serif;;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #7235c2;
+}
+
+#nav-menu {
+  display: flex;
+  gap: 1.25rem;
+}
+
+#nav-menu a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+#nav-menu a:hover {
+  color: #2c6e9c;
+}
+
+#cart-indicator {
+  font-weight: 600;
+  background: #eef4f8;
+  padding: 0.3rem 0.85rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+/* ── Hero ── */
+
+#hero {
+  text-align: center;
+  padding: 4rem 1.25rem;
+  background: linear-gradient(135deg, #e8f0f7 0%, #d4e3ed 100%);
+  border-radius: 0 0 12px 12px;
+  margin-top: 0;
+}
+
+#hero-title {
+  font-size: 2rem;
+  color: #1a4b6b;
+  margin-bottom: 0.5rem;
+}
+
+#hero-subtitle {
+  font-size: 1.1rem;
+  color: #555;
+}
+
+/* ── Products ── */
+
+#products {
+  padding: 3rem 0;
+}
+
+#products-title {
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  color: #1a4b6b;
+}
+
+#products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.product-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: box-shadow 0.2s;
+}
+
+.product-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.product-image {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: #e0e0e0;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888;
+  font-size: 0.85rem;
+  margin-bottom: 0.75rem;
+}
+
+.product-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.15rem;
+}
+
+.product-artist {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 0.4rem;
+}
+
+.product-price {
+  font-weight: 700;
+  color: #2c6e9c;
+  margin-bottom: 0.75rem;
+}
+
+.add-to-cart {
+  background: #2c6e9c;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.add-to-cart:hover {
+  background: #1f5378;
+}
+
+/* ── Cart ── */
+
+#cart {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+#cart-title {
+  font-size: 1.4rem;
+  color: #1a4b6b;
+  margin-bottom: 1rem;
+}
+
+#cart-items {
+  min-height: 3rem;
+  margin-bottom: 1rem;
+}
+
+#cart-empty-msg {
+  color: #999;
+  font-style: italic;
+}
+
+#cart-total {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+#cart-total-amount {
+  color: #2c6e9c;
+}
+
+#cart-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+#clear-cart-btn,
+#checkout-btn {
+  border: none;
+  border-radius: 6px;
+  padding: 0.55rem 1.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, opacity 0.2s;
+}
+
+#clear-cart-btn {
+  background: #e0e0e0;
+  color: #333;
+}
+
+#clear-cart-btn:hover {
+  background: #ccc;
+}
+
+#checkout-btn {
+  background: #2c6e9c;
+  color: #fff;
+}
+
+#checkout-btn:hover {
+  background: #1f5378;
+}
+
+/* ── Footer ── */
+
+#footer {
+  text-align: center;
+  padding: 1.5rem 1.25rem;
+  border-top: 1px solid #ddd;
+  color: #888;
+  font-size: 0.85rem;
+}
+
+/* ── Responsive ── */
+
+@media (max-width: 600px) {
+  #header-inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  #nav-menu {
+    gap: 1rem;
+  }
+
+  #hero {
+    padding: 2.5rem 1rem;
+  }
+
+  #hero-title {
+    font-size: 1.5rem;
+  }
+
+  #products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #cart-actions {
+    flex-direction: column;
+  }
+
+  #clear-cart-btn,
+  #checkout-btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>CD Store</title>
+   <link rel="stylesheet" href="/css/styles.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+   <script src="/js/script.js"></script>
+</head>
+<body>
+
+   <header id="header">
+      <div id="header-inner">
+         <h1 id="site-title">보라해 Store</h1>
+         <nav id="nav-menu">
+            <a href="#hero">Home</a>
+            <a href="#products">CDs</a>
+            <a href="#cart">Cart</a>
+         </nav>
+         <div id="cart-indicator"><i class="fas fa-shopping-cart"></i> (<span id="cart-count">0</span>)</div>
+      </div>
+   </header>
+
+   <main>
+
+      <section id="hero">
+         <h2 id="hero-title">Tu tiendita de Confianza</h2>
+         <p id="hero-subtitle">Acceso a mi discografia favorita de todos los tiempos. Compartiendola con la comunidad.</p>
+      </section>
+
+      <section id="products">
+         <h2 id="products-title">Available CDs</h2>
+         <div id="products-grid">
+
+            <!-- <article class="product-card" data-id="cd-1">
+               <div class="product-image">Cover</div>
+               <h3 class="product-title">LOVE YOURSELF承 ‘HER’</h3>
+               <p class="product-artist">BTS</p>
+               <p class="product-price">$12.99</p>
+               <button class="add-to-cart">Add to Cart</button>
+            </article>
+
+            <article class="product-card" data-id="cd-2">
+               <div class="product-image">Cover</div>
+               <h3 class="product-title">LOVE YOURSELF 轉 ‘TEAR’</h3>
+               <p class="product-artist">BTS</p>
+               <p class="product-price">$10.99</p>
+               <button class="add-to-cart">Add to Cart</button>
+            </article>
+
+            <article class="product-card" data-id="cd-3">
+               <div class="product-image">Cover</div>
+               <h3 class="product-title">DARK & WILD</h3>
+               <p class="product-artist">BTS</p>
+               <p class="product-price">$11.99</p>
+               <button class="add-to-cart">Add to Cart</button>
+            </article>
+
+            <article class="product-card" data-id="cd-4">
+               <div class="product-image">Cover</div>
+               <h3 class="product-title">BE</h3>
+               <p class="product-artist">BTS</p>
+               <p class="product-price">$19.99</p>
+               <button class="add-to-cart">Add to Cart</button>
+            </article> -->
+
+         </div>
+      </section>
+
+      <section id="cart">
+         <h2 id="cart-title">Shopping Cart</h2>
+         <div id="cart-items">
+            <p id="cart-empty-msg">Your cart is empty.</p>
+         </div>
+         <p id="cart-total">Total: $<span id="cart-total-amount">0</span></p>
+         <div id="cart-actions">
+            <button id="clear-cart-btn">Clear Cart</button>
+            <button id="checkout-btn">Checkout</button>
+         </div>
+      </section>
+
+   </main>
+
+   <footer id="footer">
+      <p id="footer-text">&copy; 2026 보라해 Store — built with Love</p>
+   </footer>
+
+</body>
+</html>
