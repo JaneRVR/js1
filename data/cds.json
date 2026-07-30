@@ -30,5 +30,13 @@
     "precio": 19.99,
     "genero": "K-Pop",
     "imagen": "img/be.jpg"
+  }, 
+  {
+    "id": "cd-5",
+    "titulo": " WINGS",
+    "artista": "BTS",
+    "precio": 23.89,
+    "genero": "K-Pop",
+    "imagen": "img/WINGS.jpg"
   }
 ]
