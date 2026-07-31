@@ -12,9 +12,10 @@ html {
 
 body {
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  background: #f4f4f4;
-  color: #333;
   line-height: 1.6;
+  color: #212529;
+  background-color: #f8f9fa;
+  padding-bottom: 2rem;
 }
 
 /* ── Layout container ── */
@@ -48,7 +49,7 @@ main,
 }
 
 #site-title {
-  font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", "NanumGothic", "Dotum", "Gulim", sans-serif;;
+  font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans CJK KR", "NanumGothic", "Dotum", "Gulim", sans-serif;
   font-size: 1.5rem;
   font-weight: 700;
   color: #7235c2;
@@ -76,6 +77,7 @@ main,
   padding: 0.3rem 0.85rem;
   border-radius: 20px;
   font-size: 0.9rem;
+  color: #1a4b6b;
 }
 
 /* ── Hero ── */
@@ -99,10 +101,64 @@ main,
   color: #555;
 }
 
+/* ── Agregar CD (Ajustado a tu paleta) ── */
+
+#add-cd-section {
+  background-color: #ffffff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  margin: 3rem 0 1rem 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+
+#add-cd-section h2 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  color: #1a4b6b;
+  border-bottom: 2px solid #eef4f8;
+  padding-bottom: 0.5rem;
+}
+
+#add-cd-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+#add-cd-form input {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+  flex: 1 1 180px;
+}
+
+#add-cd-form input:focus {
+  border-color: #2c6e9c;
+}
+
+#add-cd-form button {
+  background-color: #2c6e9c;
+  color: #ffffff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+#add-cd-form button:hover {
+  background-color: #1f5378;
+}
+
 /* ── Products ── */
 
 #products {
-  padding: 3rem 0;
+  padding: 2rem 0;
 }
 
 #products-title {
@@ -138,6 +194,7 @@ main,
   aspect-ratio: 1 / 1;
   background: #e0e0e0;
   border-radius: 6px;
+  overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -146,10 +203,17 @@ main,
   margin-bottom: 0.75rem;
 }
 
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
 .product-title {
   font-size: 1.1rem;
   font-weight: 700;
   margin-bottom: 0.15rem;
+  color: #212529;
 }
 
 .product-artist {
@@ -174,6 +238,7 @@ main,
   font-weight: 600;
   cursor: pointer;
   transition: background 0.2s;
+  width: 100%;
 }
 
 .add-to-cart:hover {
@@ -204,6 +269,29 @@ main,
 #cart-empty-msg {
   color: #999;
   font-style: italic;
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.remove-from-cart-btn {
+  /* background-color: #dc3545; */
+  color: #ffffff;
+  border: none;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: background-color 0.2s ease;
+}
+
+.remove-from-cart-btn:hover {
+  background-color: #b3d8f7;
 }
 
 #cart-total {
@@ -280,6 +368,15 @@ main,
 
   #hero-title {
     font-size: 1.5rem;
+  }
+
+  #add-cd-form {
+    flex-direction: column;
+  }
+
+  #add-cd-form input,
+  #add-cd-form button {
+    width: 100%;
   }
 
   #products-grid {
